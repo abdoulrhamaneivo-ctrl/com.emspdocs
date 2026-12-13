@@ -57,3 +57,8 @@ Une note de déploiement est disponible dans [DEPLOYMENT_PROFREEHOST.md](DEPLOYM
 Projet développé dans le cadre de la digitalisation des services et de l’amélioration des outils numériques de l’EMSP.
 
 **Dépôt :** [abdoulrhamaneivo-ctrl/com.emspdocs](https://github.com/abdoulrhamaneivo-ctrl/com.emspdocs)
+
+
+## Architecture et démonstration
+
+- [Vue d’architecture et guide de démonstration](docs/ARCHITECTURE_OVERVIEW.md)
